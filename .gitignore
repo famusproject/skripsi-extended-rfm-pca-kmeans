@@ -1,0 +1,27 @@
+# Privasi dan ukuran file: jangan unggah data pelanggan dan keluaran privat
+/data/raw/
+/data/processed/
+/data/contoh/*.csv
+/model/
+/hasil/
+/literatur/*.pdf
+/pedoman/*.pdf
+/draft/*.docx
+*.xlsx
+*.csv
+.env
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+data/
+datasets/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.db
+*.sqlite
